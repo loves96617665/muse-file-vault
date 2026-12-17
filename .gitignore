@@ -1,0 +1,17 @@
+# Stored files and local state — never commit
+files/
+trash/
+exports/
+incoming/
+index.db
+config.json
+*.log
+__pycache__/
+*.pyc
+
+# Credentials — never commit
+*credentials*
+*.env
+.env*
+*.pem
+*.key
